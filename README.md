@@ -1,5 +1,17 @@
 # LDAP Browser for Firefox
 
+> [!IMPORTANT]
+> **This repository has moved to [ericwb/ldap-browser](https://github.com/ericwb/ldap-browser)**,
+> which builds both the Firefox add-on and the Chrome extension from one
+> codebase. New releases, fixes and issues are there; this repository is
+> archived. Its history is included in the new repository.
+>
+> The Firefox add-on keeps its ID (`ldap-browser@ericwb.github.io`), so you can
+> install a newer release from
+> [ericwb/ldap-browser/releases](https://github.com/ericwb/ldap-browser/releases)
+> over this one. Install the matching `ldap-browser-helper-<version>` bundle
+> from the same release.
+
 A Firefox add-on for browsing Active Directory and other LDAP directories
 (OpenLDAP, 389 DS, FreeIPA, and so on) in a browser tab:
 
